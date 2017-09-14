@@ -7,7 +7,7 @@ This tutorial will walk you through on how to deploy WAR file from your local ma
 2. Create a project
 3. Install oc client locally
 4. Login to Openshift online 3 with email and password
-* oc login https://api.starter-us-<COAST>-<NUM>.openshift.com:443
+* oc login https://api.starter-us-COAST-NUM.openshift.com:443
 
 ### Create MySQL service
 It will be better to create MySQL service first before creating Tomcat service so we will have MySQL database connection info in advance
@@ -43,6 +43,6 @@ oc create configmap config --from-file=application.properties
 
 ### Misc
 * Open terminal locally
-1. oc login https://api.starter-us-<COAST>-<NUM>.openshift.com:443
+1. oc login https://api.starter-us-COAST-NUM.openshift.com:443
 2. oc get pod
 3. oc exec -it <POD_NAME> sh
