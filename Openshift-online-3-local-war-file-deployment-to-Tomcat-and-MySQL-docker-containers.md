@@ -43,6 +43,6 @@ oc create configmap config --from-file=application.properties
 
 ### Misc
 * Open terminal locally
-`oc login https://api.starter-us-<COAST>-<NUM>.openshift.com:443`
-`oc get pod`
-`oc exec -it <POD_NAME> sh`
+1. oc login https://api.starter-us-<COAST>-<NUM>.openshift.com:443
+2. oc get pod
+3. oc exec -it <POD_NAME> sh
